@@ -114,7 +114,7 @@
           </IconButton>
         </DrawerHeader>
 
-  <Avatar sx={{mx: 'auto', width: open ? 88 : 44, height: open ? 88 : 44, my: 7, border:" 2px solid grey", transition: "0.25s"}} alt="Remy Sharp" src="/mohamedatef.jpg.png" />
+  <Avatar sx={{mx: 'auto', width: open ? 88 : 44, height: open ? 88 : 44, my: 7, border:" 2px solid grey", transition: "0.25s"}} alt="Remy Sharp" src={`${import.meta.env.BASE_URL}mohamedatef.jpg.png`} />
         <Typography align='center' sx={{fontSize: open ? 17 : 0, transition: "0.25s"}}>Mohamed</Typography>
         <Typography align='center' sx={{fontSize: open ? 15 : 0, transition: "0.25s", color: theme.palette.info.main}}>Admin</Typography>
         <Divider />
@@ -157,7 +157,7 @@
         <List>
           {Array2.map((item) => (
 
-            <Tooltip key={item.path}  title={open ? null : item.text} placement="left">
+            <Tooltip key={item.path} title={open ? null : item.text} placement="left">
 
             <ListItem disablePadding sx={{ display: 'block' }}>
               <ListItemButton
@@ -196,7 +196,7 @@
         <List>
           {Array3.map((item) => (
 
-            <Tooltip key={item.path}  title={open ? null : item.text} placement="left">
+            <Tooltip key={item.path} title={open ? null : item.text} placement="left">
 
             <ListItem disablePadding sx={{ display: 'block' }}>
               <ListItemButton

@@ -37,7 +37,11 @@ const router = createBrowserRouter([
       {path: '*', element: <NotFound />},
     ],
   },
-]);
+],
+{
+    basename: import.meta.env.BASE_URL, // <-- الإضافة المهمة هنا
+  }
+);
 
 // 2. تشغيل التطبيق
 createRoot(document.getElementById('root')!).render(

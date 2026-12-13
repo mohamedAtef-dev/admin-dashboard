@@ -11,4 +11,4 @@ export const getDesignTokens = (mode: PaletteMode) => ({
           // palette values for dark mode
         }),
   },
-}); 
+});
